@@ -32,3 +32,7 @@ artifacts/
 
 # Documentos privados de despliegue
 claude-despliegue.md
+
+# Material local: pruebas (con credenciales), competencias y documentos generados
+output/
+Claude outputs/
